@@ -248,11 +248,11 @@ export const senaraiFaq: Faq[] = [
 // Contact info
 export const contactInfo = {
   namaVenue: "Rumah Seri Harmoni",
-  pegawai: "Puan Rozita",
+  pegawai: "Azlan bin Ahmad",
   tagline: "Tempat Event Wedding Tradisional (Melayu • Nusantara)",
   alamat: "Kampung Warisan Budaya, Selangor, Malaysia",
-  telefon: "019-474 5349",
-  telefonRaw: "60194745349",
+  telefon: "019-5612141",
+  telefonRaw: "60195612141",
   email: "info@rumahseriharmoni.com.my",
   waktuLawat: "Sabtu & Ahad (10:00 Pagi - 5:00 Petang) - Atas Temujanji"
 };

@@ -24,7 +24,7 @@ export const Form: React.FC = () => {
     setPaxCount(val || '150');
   };
 
-  // Handle direct WhatsApp submission to Puan Rozita (019-474 5349)
+  // Handle direct WhatsApp submission to Azlan bin Ahmad (019-5612141)
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
@@ -55,7 +55,7 @@ export const Form: React.FC = () => {
     }
 
     const message = 
-`Salam Puan Rozita, saya ingin membuat pertanyaan tarikh dan tempahan bagi Rumah Seri Harmoni (Tempat Event Wedding Tradisional Melayu • Nusantara).
+`Salam ${contactInfo.pegawai}, saya ingin membuat pertanyaan tarikh dan tempahan bagi Rumah Seri Harmoni (Tempat Event Wedding Tradisional Melayu • Nusantara).
 
 *Maklumat Majlis:*
 • *Nama Tuan Rumah:* ${customerName.trim()}
@@ -68,12 +68,12 @@ ${notes.trim() ? `• *Catatan Tambahan:* ${notes.trim()}\n` : ''}
 ✓ Dewan Semi Terbuka
 ✓ Parking Luas & Selamat
 
-Mohon semak sama ada tarikh ini masih ada kekosongan. Terima kasih Puan Rozita!`;
+Mohon semak sama ada tarikh ini masih ada kekosongan. Terima kasih ${contactInfo.pegawai}!`;
 
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/${contactInfo.telefonRaw}?text=${encodedMessage}`;
     
-    // Redirect terus ke WhatsApp Puan Rozita
+    // Redirect terus ke WhatsApp Azlan bin Ahmad
     window.location.href = whatsappUrl;
   };
 
@@ -100,7 +100,7 @@ Mohon semak sama ada tarikh ini masih ada kekosongan. Terima kasih Puan Rozita!`
                 </span>
               </div>
               <p className="booking-helper-text">
-                Butiran yang diisi akan dihantar terus ke WhatsApp Puan Rozita secara automatik.
+                Butiran yang diisi akan dihantar terus ke WhatsApp {contactInfo.pegawai} secara automatik.
               </p>
             </div>
 
@@ -216,12 +216,12 @@ Mohon semak sama ada tarikh ini masih ada kekosongan. Terima kasih Puan Rozita!`
                     <Phone size={22} fill="currentColor" />
                   </span>
                   <span className="submit-btn-content">
-                    <span className="submit-btn-title">Hantar WhatsApp ke Puan Rozita</span>
+                    <span className="submit-btn-title">Hantar WhatsApp ke {contactInfo.pegawai}</span>
                     <span className="submit-btn-sub">{contactInfo.telefon} • Semakan Segera</span>
                   </span>
                 </button>
                 <p className="form-privacy-note">
-                  * Butiran anda dihantar terus melalui WhatsApp rasmi Puan Rozita tanpa sebarang caj pendaftaran.
+                  * Butiran anda dihantar terus melalui WhatsApp rasmi {contactInfo.pegawai} tanpa sebarang caj pendaftaran.
                 </p>
               </div>
 

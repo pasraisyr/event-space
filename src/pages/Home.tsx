@@ -21,16 +21,16 @@ export const Home: React.FC = () => {
 
       {/* Floating WhatsApp Quick Contact Button (Khusus Mesra Mobile) */}
       <a 
-        href={`https://wa.me/${contactInfo.telefonRaw}?text=${encodeURIComponent('Salam Puan Rozita, saya ingin bertanya tentang ketersediaan slot bagi Rumah Seri Harmoni.')}`}
+        href={`https://wa.me/${contactInfo.telefonRaw}?text=${encodeURIComponent(`Salam ${contactInfo.pegawai}, saya ingin bertanya tentang ketersediaan slot bagi Rumah Seri Harmoni.`)}`}
         className="floating-whatsapp-btn"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Hubungi WhatsApp Puan Rozita"
+        aria-label={`Hubungi WhatsApp ${contactInfo.pegawai}`}
       >
         <div className="floating-whatsapp-icon">
           <Phone size={22} fill="currentColor" />
         </div>
-        <span className="floating-whatsapp-text">WhatsApp Puan Rozita</span>
+        <span className="floating-whatsapp-text">WhatsApp {contactInfo.pegawai}</span>
       </a>
     </div>
   );
